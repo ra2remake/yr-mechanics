@@ -1,0 +1,160 @@
+{
+  "id": "ww:yr-mechanics",
+  "version": "1.0.0",
+  "requires": {
+    "ww:mechanics": "1.0.0"
+  },
+  "patches": [
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "world",
+        "overload"
+      ],
+      "value": [
+        {
+          "count": 3,
+          "damage": 0,
+          "interval": 30
+        },
+        {
+          "count": 6,
+          "damage": 50,
+          "interval": 60
+        },
+        {
+          "count": 10,
+          "damage": 100,
+          "interval": 60
+        },
+        {
+          "count": 50,
+          "damage": 500,
+          "interval": 60
+        }
+      ],
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "hospitalDelay"
+      ],
+      "value": 50,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "hospitalHeal"
+      ],
+      "value": 20,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "workshopDelay"
+      ],
+      "value": 75,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "occupyDamage"
+      ],
+      "value": 120,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "occupyRof"
+      ],
+      "value": 120,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "occupyRange"
+      ],
+      "value": 5,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "bunkerDamage"
+      ],
+      "value": 130,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "bunkerRof"
+      ],
+      "value": 130,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "openDamage"
+      ],
+      "value": 120,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "openRange"
+      ],
+      "value": 2,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "prismDelay"
+      ],
+      "value": 45,
+      "replaces": "*"
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "bombDamage"
+      ],
+      "value": 450,
+      "replaces": "*"
+    }
+  ]
+}
