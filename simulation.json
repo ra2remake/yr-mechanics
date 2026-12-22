@@ -6,6 +6,24 @@
   },
   "patches": [
     {
+      "op": "add",
+      "path": [
+        "settings",
+        "strategy",
+        "mutationFrames"
+      ],
+      "value": 60
+    },
+    {
+      "op": "add",
+      "path": [
+        "settings",
+        "strategy",
+        "controlDelay"
+      ],
+      "value": 36
+    },
+    {
       "op": "replace",
       "path": [
         "settings",
@@ -155,6 +173,43 @@
       ],
       "value": 450,
       "replaces": "*"
+    },
+    {
+      "op": "add",
+      "path": [
+        "settings",
+        "strategy",
+        "timing",
+        "magnetic"
+      ],
+      "value": {
+        "speed": 14,
+        "turnRate": 4,
+        "climb": 5,
+        "height": 500,
+        "acceleration": 2,
+        "wobbles": 150,
+        "deviation": 40
+      }
+    },
+    {
+      "op": "replace",
+      "path": [
+        "settings",
+        "strategy",
+        "crashPercent"
+      ],
+      "value": 100,
+      "replaces": "*"
+    },
+    {
+      "op": "add",
+      "path": [
+        "settings",
+        "strategy",
+        "currentStrengthDamage"
+      ],
+      "value": true
     }
   ]
 }
